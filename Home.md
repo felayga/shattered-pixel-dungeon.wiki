@@ -11,7 +11,7 @@ more things to eat
 
 leveling progression
 
-more stats (str+con = toughness, dex+cha = cunning, int+wis = enlightenment)
+more stats (str+con = toughness, dex+cha = finesse, int+wis = enlightenment)
 
 more potions
 

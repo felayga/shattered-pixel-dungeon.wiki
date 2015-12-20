@@ -9,6 +9,10 @@ overhaul wells
 
 more things to eat
 
+leveling progression
+
+more stats (str, dex, con, int, wis, cha?  something not quite as tedious?)
+
 more potions
 
 BUC status on items

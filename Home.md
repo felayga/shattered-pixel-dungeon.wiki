@@ -11,7 +11,7 @@ more things to eat
 
 leveling progression
 
-more stats (str, dex, con, int, wis, cha?  something not quite as tedious?)
+more stats (str+con = toughness, dex+cha = cunning, int+wis = enlightenment)
 
 more potions
 
@@ -23,7 +23,13 @@ bag contents more controllable instead of grabbing whatever fits
 
 gold as normal inventory item
 
-more equippable slots (weapon, offhand, body, hands, feet, cloak, ring, ring, amulet, face, UNDETERMINED, UNDETERMINED)
+more equippable slots
+
+main/functional: (weapon, offhand, tool, tool)
+
+armor: (body, hands, feet, cloak)
+
+trinket: (ring, ring, amulet, face)
 
 overhaul doors
 
